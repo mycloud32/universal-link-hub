@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Universal Link Hub</title>
+<meta name="description" content="Personal launchpad for all my favorite websites.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600&family=Orbitron:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/core/app.css">
+</head>
+<body>
+<div class="grid-bg" aria-hidden="true"></div>
+<aside class="rail">
+  <div class="brand">UNIVERSAL<br>LINK HUB</div>
+  <nav id="nav" aria-label="Features"></nav>
+  <button id="lock" class="ghost" title="Re-lock 18+ content">Lock 18+</button>
+</aside>
+<main id="stage" tabindex="-1"></main>
+<dialog id="gate">
+  <h2>Age check</h2>
+  <p>This section may include adult content. Continue only if you are 18 or older.</p>
+  <div class="row"><button id="gate-no" class="ghost">I am under 18</button><button id="gate-yes">I am 18 or older</button></div>
+</dialog>
+<div id="toast" role="status"></div>
+<script type="module" src="/core/app.js"></script>
+</body>
+</html>
